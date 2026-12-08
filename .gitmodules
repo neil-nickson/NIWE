@@ -1,0 +1,9 @@
+[submodule "NIWE-Data-Analysis-Visualisation-Automation"]
+	path = NIWE-Data-Analysis-Visualisation-Automation
+	url = https://github.com/neil-nickson/NIWE-Data-Analysis-Visualisation-Automation.git
+[submodule "NIWE-parser"]
+	path = NIWE-parser
+	url = https://github.com/neil-nickson/NIWE-parser.git
+[submodule "NIWE-Oneshore-Wind-Capacity"]
+	path = NIWE-Oneshore-Wind-Capacity
+	url = https://github.com/neil-nickson/NIWE-Oneshore-Wind-Capacity.git
